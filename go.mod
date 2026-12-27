@@ -6,7 +6,7 @@ toolchain go1.27.3
 
 require (
 	github.com/adrg/frontmatter v0.2.0
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.17
 	gopkg.in/yaml.v3 v3.0.1
 )
 
