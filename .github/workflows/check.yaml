@@ -32,7 +32,7 @@ jobs:
       - name: Build frontend
         run: cd web && bun install --frozen-lockfile && bun run build
       - name: Lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: latest
           only-new-issues: true
